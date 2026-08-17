@@ -142,4 +142,4 @@ AI helped with the initial bridge/module scaffold, parser skeleton, and some fir
 
 ## Screen recording
 
-The screen recording is here: [bank-sms-parser-demo.mp4](https://github.com/Hidayat017/bank-sms-parser/blob/main/demo/bank-sms-parser-demo.mp4).
+The screen recording is here: [bank-sms-parser-demo.mp4](https://github.com/Hidayat112/bank-sms-parser/blob/main/demo/bank-sms-parser-demo.mp4).
