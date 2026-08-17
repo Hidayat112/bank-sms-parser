@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "minimumConfidence": 0.6,
+  "banks": [
+    "Axis Bank",
+    "HDFC Bank",
+    "HDFC",
+    "ICICI Bank",
+    "State Bank of India",
+    "SBI",
+    "Kotak Mahindra Bank",
+    "IndusInd Bank",
+    "Federal Bank",
+    "Bank of Baroda",
+    "BOBCARD",
+    "Yes Bank",
+    "RBL Bank",
+    "IDFC FIRST Bank",
+    "AU Small Finance Bank",
+    "American Express",
+    "HSBC",
+    "Standard Chartered",
+    "Citibank"
+  ],
+  "products": [
+    {
+      "issuer": "Federal Bank",
+      "patterns": [
+        "\\bEdge\\s+Federal\\b",
+        "\\bJupiter\\b"
+      ]
+    },
+    {
+      "issuer": "BOBCARD / Bank of Baroda",
+      "patterns": [
+        "\\bBOBCARD\\s+One\\b"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "reason": "DECLINED",
+      "patterns": [
+        "\\b(?:declined|failed|unsuccessful)\\b"
+      ]
+    },
+    {
+      "reason": "FUTURE_AUTO_DEBIT",
+      "patterns": [
+        "\\bwill\\s+(?:be\\s+)?(?:auto[ -]?)?debited\\b",
+        "\\b(?:scheduled|upcoming)\\s+(?:debit|payment)\\b",
+        "\\be[ -]?mandate\\b"
+      ]
+    },
+    {
+      "reason": "OTP",
+      "patterns": [
+        "\\bOTP\\b",
+        "\\bone[ -]?time password\\b",
+        "\\bverification code\\b"
+      ]
+    },
+    {
+      "reason": "DEBIT_CARD",
+      "patterns": [
+        "\\bdebit\\s+card\\b"
+      ]
+    },
+    {
+      "reason": "UPI_BANK_ACCOUNT",
+      "patterns": [
+        "\\bUPI\\b",
+        "\\bVPA\\b"
+      ]
+    },
+    {
+      "reason": "SALARY_CREDIT",
+      "patterns": [
+        "\\bSALARY\\b"
+      ]
+    },
+    {
+      "reason": "INVESTMENT",
+      "patterns": [
+        "\\b(?:SIP|mutual\\s+fund|folio|investment)\\b"
+      ]
+    },
+    {
+      "reason": "INSURANCE",
+      "patterns": [
+        "\\b(?:insurance|policy\\s+[A-Z0-9-]+|premium\\s+of)\\b"
+      ]
+    },
+    {
+      "reason": "EMI_CONVERSION",
+      "patterns": [
+        "\\bconverted\\s+to\\s+EMI\\b"
+      ]
+    },
+    {
+      "reason": "FEE_OR_CHARGE",
+      "patterns": [
+        "\\b(?:finance|late|annual)\\s+charge\\b",
+        "\\binterest\\s+charged\\b",
+        "\\bGST\\b"
+      ]
+    },
+    {
+      "reason": "CARD_PAYMENT",
+      "patterns": [
+        "\\bpayment\\s+of\\b.{0,40}\\breceived\\s+towards\\b.{0,30}\\bcredit\\s+card\\b",
+        "\\bcard\\s+payment\\s+(?:received|successful)\\b"
+      ]
+    },
+    {
+      "reason": "BILL_DUE",
+      "patterns": [
+        "\\b(?:bill|payment|amount|minimum)\\b.{0,40}\\b(?:is\\s+)?due\\b",
+        "\\bdue date\\b",
+        "\\bstatement generated\\b"
+      ]
+    },
+    {
+      "reason": "BALANCE_ALERT",
+      "patterns": [
+        "^(?:dear\\s+customer,?\\s+)?(?:avl\\.?|available)\\s+bal",
+        "\\bavailable\\s+balance\\b"
+      ]
+    },
+    {
+      "reason": "OFFER",
+      "patterns": [
+        "\\b(?:get\\s+(?:flat\\s+)?\\d+%\\s+off|offer|apply now|pre-approved|preapproved|sale)\\b"
+      ]
+    },
+    {
+      "reason": "INCOMPLETE_TRANSACTION",
+      "patterns": [
+        "\\b(?:pending|processing|initiated)\\b"
+      ]
+    },
+    {
+      "reason": "ATM_WITHDRAWAL",
+      "patterns": [
+        "\\b(?:cash withdrawal|withdrawn|ATM withdrawal)\\b"
+      ]
+    },
+    {
+      "reason": "SAVINGS_ACCOUNT",
+      "patterns": [
+        "\\b(?:a/?c|acct|account)\\b.{0,50}\\b(?:debited|credited|transferred|sent)\\b",
+        "\\b(?:debited|credited|transferred|sent)\\b.{0,50}\\b(?:from|to)\\s+(?:your\\s+)?(?:a/?c|acct|account)\\b",
+        "\\b(?:transferred|sent|received)\\b.{0,80}\\b(?:a/?c|acct|account|IMPS|NEFT|RTGS)\\b"
+      ]
+    }
+  ],
+  "currencies": [
+    {
+      "code": "INR",
+      "symbols": ["₹", "INR", "Rs.", "Rs"]
+    },
+    {
+      "code": "USD",
+      "symbols": ["$", "USD"]
+    },
+    {
+      "code": "EUR",
+      "symbols": ["€", "EUR"]
+    },
+    {
+      "code": "GBP",
+      "symbols": ["£", "GBP"]
+    },
+    {
+      "code": "AED",
+      "symbols": ["AED"]
+    },
+    {
+      "code": "SGD",
+      "symbols": ["SGD"]
+    },
+    {
+      "code": "CAD",
+      "symbols": ["CAD"]
+    },
+    {
+      "code": "AUD",
+      "symbols": ["AUD"]
+    },
+    {
+      "code": "JPY",
+      "symbols": ["JPY", "¥"]
+    }
+  ]
+}
