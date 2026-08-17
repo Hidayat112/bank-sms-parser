@@ -142,4 +142,4 @@ AI helped with the initial bridge/module scaffold, parser skeleton, and some fir
 
 ## Screen recording
 
-The local demo is at [`demo/bank-sms-parser-demo.mp4`](demo/bank-sms-parser-demo.mp4). Before submission, this should be uploaded and replaced with the public recording URL requested by the assignment.
+The screen recording is here: [bank-sms-parser-demo.mp4](https://github.com/Hidayat017/bank-sms-parser/blob/main/demo/bank-sms-parser-demo.mp4).
